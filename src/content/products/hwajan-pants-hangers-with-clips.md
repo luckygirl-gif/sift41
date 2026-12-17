@@ -1,5 +1,5 @@
 ---
-title: "HWAJAN Pants Hangers with Clips — 14 Inch, 20 Pack"
+title: "Pants Hangers with Clips, 14 Inch, 20 Pack"
 brand: "HWAJAN"
 category: "home"
 image: "/images/products/hwajan-pants-hangers-with-clips.jpg"
