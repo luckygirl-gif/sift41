@@ -1,5 +1,5 @@
 ---
-title: "Pura Car Pro Smart Fragrance Diffuser — with 1 Refill"
+title: "Pura Car Pro Smart Fragrance Diffuser, with 1 Refill"
 brand: "Pura"
 category: "home"
 image: "/images/products/pura-car-pro-smart-diffuser.jpg"
@@ -10,8 +10,8 @@ links:
   - label: "Amazon"
     labelKo: "아마존"
     url: "https://link.amazon/B08wv2D9i"
-  - label: "Pura.com — $20 off a first order of $50+"
-    labelKo: "Pura 공식몰 — 첫 주문 $50 이상이면 $20 할인"
+  - label: "Pura.com: $20 off a first order of $50+"
+    labelKo: "Pura 공식몰: 첫 주문 $50 이상이면 $20 할인"
     url: "https://rwrd.io/ref_6VGXFZO?s"
 summary: "A cordless, rechargeable car diffuser that starts when the car moves and stops when it parks. App or button control, one New Car refill included."
 descEn: |-

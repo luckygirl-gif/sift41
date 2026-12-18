@@ -1,5 +1,5 @@
 ---
-title: "CACHOO Stainless Steel Egg Cooker — 14 Eggs, 2-Tier"
+title: "CACHOO Stainless Steel Egg Cooker, 14 Eggs, 2-Tier"
 brand: "CACHOO"
 category: "home"
 image: "/images/products/cachoo-stainless-steel-egg-cooker.jpg"

@@ -1,5 +1,5 @@
 ---
-title: "Sealy Dreamlife Memory Foam Cooling Pillow — SealyChill Gel, Standard"
+title: "Sealy Dreamlife Memory Foam Cooling Pillow, SealyChill Gel, Standard"
 brand: "Sealy"
 category: "home"
 image: "/images/products/sealy-dreamlife-cooling-pillow.jpg"

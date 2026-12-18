@@ -1,5 +1,5 @@
 ---
-title: "Kérastase Résistance Ciment Thermique — Heat Protecting Blow-Dry Primer"
+title: "Kérastase Résistance Ciment Thermique, Heat Protecting Blow-Dry Primer"
 brand: "Kérastase"
 category: "beauty"
 image: "/images/products/kerastase-resistance-ciment-thermique.jpg"

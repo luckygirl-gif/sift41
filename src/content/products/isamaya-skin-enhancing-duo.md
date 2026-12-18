@@ -1,5 +1,5 @@
 ---
-title: "ISAMAYA Skin Enhancing Duo — Cream Blush + Highlighter"
+title: "ISAMAYA Skin Enhancing Duo, Cream Blush + Highlighter"
 brand: "ISAMAYA"
 category: "beauty"
 image: "/images/products/isamaya-skin-enhancing-duo.jpg"

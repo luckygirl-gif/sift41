@@ -1,5 +1,5 @@
 ---
-title: "STAUB Wa-NABE L 20cm — Enameled Cast Iron Pot, Black"
+title: "STAUB Wa-NABE L 20cm, Enameled Cast Iron Pot, Black"
 brand: "STAUB"
 category: "home"
 image: "/images/products/staub-wa-nabe-20cm.jpg"

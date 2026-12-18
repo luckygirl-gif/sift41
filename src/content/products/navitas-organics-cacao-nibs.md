@@ -1,5 +1,5 @@
 ---
-title: "Navitas Organics Cacao Nibs — Unsweetened, 16 oz"
+title: "Navitas Organics Cacao Nibs, Unsweetened, 16 oz"
 brand: "Navitas Organics"
 category: "health"
 image: "/images/products/navitas-organics-cacao-nibs.jpg"

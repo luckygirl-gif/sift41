@@ -9,7 +9,7 @@ const products = (await getCollection('products')).sort(
 const categories = [...new Set(products.map((p) => p.data.category))].sort();
 const CAT_KO = { beauty: '뷰티', health: '건강', home: '홈', book: '책' };
 ---
-<Base title="Sift41 — Curated picks">
+<Base title="Sift41 | Curated picks">
   <section class="hero">
     <h1>
       <span class="t-en">Curated picks worth your attention.</span>

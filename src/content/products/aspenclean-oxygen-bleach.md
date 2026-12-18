@@ -1,5 +1,5 @@
 ---
-title: "AspenClean Oxygen Bleach Powder — EWG Verified"
+title: "AspenClean Oxygen Bleach Powder, EWG Verified"
 brand: "AspenClean"
 category: "home"
 image: "/images/products/aspenclean-oxygen-bleach.jpg"

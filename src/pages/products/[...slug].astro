@@ -45,7 +45,7 @@ const jsonLd = {
   ...(d.brand ? { brand: { '@type': 'Brand', name: d.brand } } : {}),
 };
 ---
-<Base title={`${d.title} — Sift41`} description={d.summary} image={d.image}>
+<Base title={`${d.title} | Sift41`} description={d.summary} image={d.image}>
   <script type="application/ld+json" set:html={JSON.stringify(jsonLd)} />
   <p class="back"><a href={url('/')}><span class="t-en">← All products</span><span class="t-ko">← 전체 제품</span></a></p>
   <article class="product">
@@ -71,8 +71,8 @@ const jsonLd = {
         </a>
       )}
       {d.brand !== 'Sift@ICA Press' && <p class="disc muted">
-        <span class="t-en">Affiliate links — we may earn a small commission at no extra cost to you.</span>
-        <span class="t-ko">제휴 링크예요 — 추가 비용 없이 약간의 수수료가 저희한테 와요.</span>
+        <span class="t-en">Affiliate links. We may earn a small commission at no extra cost to you.</span>
+        <span class="t-ko">제휴 링크예요. 추가 비용 없이 약간의 수수료가 저희한테 와요.</span>
       </p>}
     </div>
   </article>

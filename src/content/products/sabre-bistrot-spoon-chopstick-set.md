@@ -1,5 +1,5 @@
 ---
-title: "Sabre Bistro Spoon & Chopstick Set — 18/10 Stainless Steel, Ivory"
+title: "Sabre Bistro Spoon & Chopstick Set, 18/10 Stainless Steel, Ivory"
 brand: "Sabre"
 category: "home"
 image: "/images/products/sabre-bistrot-spoon-chopstick-set.jpg"
@@ -8,11 +8,11 @@ buyUrl: "https://us.sabre-paris.com/products/bistrot-solid-ivory-pair-of-chopsti
 date: 2026-09-03
 summary: "A Korean spoon-and-chopstick pairing built out of Sabre's Bistro range — the same riveted café handle on both pieces, 18/10 stainless steel, bought one piece at a time in colors that overlap."
 links:
-  - label: "Chopsticks — $33 a pair"
-    labelKo: "젓가락 — 한 켤레 $33"
+  - label: "Chopsticks: $33 a pair"
+    labelKo: "젓가락: 한 켤레 $33"
     url: "https://us.sabre-paris.com/products/bistrot-solid-ivory-pair-of-chopsticks_2346-098-0002"
-  - label: "Spoon — $20 each"
-    labelKo: "숟가락 — 개당 $20"
+  - label: "Spoon: $20 each"
+    labelKo: "숟가락: 개당 $20"
     url: "https://comingsoonnewyork.com/products/test-stainless-steel-flatware?variant=49184028361010"
 descEn: |-
   A French touch for the table you sit at every day. More than something to eat rice and soup with, the <strong>Sabre Bistro Spoon & Chopstick Set</strong> changes the mood of the whole table.

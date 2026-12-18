@@ -1,5 +1,5 @@
 ---
-title: "Systane PRO Preservative Free Eye Drops — 32 Vials"
+title: "Systane PRO Preservative Free Eye Drops, 32 Vials"
 brand: "Systane"
 category: "health"
 image: "/images/products/systane-pro-preservative-free-eye-drops.jpg"

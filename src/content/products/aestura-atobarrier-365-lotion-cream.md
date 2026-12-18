@@ -1,5 +1,5 @@
 ---
-title: "AESTURA Atobarrier 365 Lotion & Cream — Day and Night"
+title: "AESTURA Atobarrier 365 Lotion & Cream, Day and Night"
 brand: "AESTURA"
 category: "beauty"
 image: "/images/products/aestura-atobarrier-365-lotion-cream.jpg"
@@ -9,11 +9,11 @@ date: 2026-12-16
 hashtags: "#aestura #atobarrier365 #ceramide #moisturizer #skinbarrier #dryskin #sensitiveskin #kbeauty #koreanskincare #skincareroutine #nightcream #facelotion #eczemaprone #fragrancefree #barrierrepair #amazonfinds #subscribeandsave #skincarefavorites #holygrail #dailyessentials #에스트라 #아토베리어365 #보습크림 #세라마이드 #장벽크림 #건성피부 #민감피부 #겨울스킨케어 #인생템 #추천템"
 summary: "A light barrier lotion for daytime and a rich barrier cream for night, from Korean skincare brand AESTURA."
 links:
-  - label: "Lotion (day) — 150 mL"
-    labelKo: "로션 (낮용) — 150mL"
+  - label: "Lotion (day): 150 mL"
+    labelKo: "로션 (낮용): 150mL"
     url: "https://link.amazon/B05QiLrU0"
-  - label: "Cream (night) — 80 mL"
-    labelKo: "크림 (밤용) — 80mL"
+  - label: "Cream (night): 80 mL"
+    labelKo: "크림 (밤용): 80mL"
     url: "https://link.amazon/B08aj67UN"
 descEn: |-
   Of all the moisturizers we've tried, the Atobarrier 365 Cream wins, and we're several tubes in. Paired with the lighter lotion, it locks moisture in and strengthens your skin barrier day and night.

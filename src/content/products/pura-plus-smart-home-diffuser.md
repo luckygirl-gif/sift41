@@ -1,5 +1,5 @@
 ---
-title: "Pura Plus Smart Home Fragrance Diffuser — White"
+title: "Pura Plus Smart Home Fragrance Diffuser, White"
 brand: "Pura"
 category: "home"
 image: "/images/products/pura-plus-smart-home-diffuser.jpg"
@@ -10,8 +10,8 @@ links:
   - label: "Amazon"
     labelKo: "아마존"
     url: "https://link.amazon/B0jhvAhp5"
-  - label: "Pura.com — $20 off a first order of $50+"
-    labelKo: "Pura 공식몰 — 첫 주문 $50 이상이면 $20 할인"
+  - label: "Pura.com: $20 off a first order of $50+"
+    labelKo: "Pura 공식몰: 첫 주문 $50 이상이면 $20 할인"
     url: "https://rwrd.io/ref_6VGXFZO?s"
 summary: "A WiFi diffuser you set on a schedule from your phone, holding two fragrance vials at once, with scents built by perfumers rather than the usual air-freshener notes."
 descEn: |-
