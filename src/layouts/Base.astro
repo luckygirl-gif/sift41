@@ -68,6 +68,7 @@ const ogImage = new URL(image || '/og-default.png', site).href;
       main { max-width:1080px; margin:0 auto; padding:1.75rem 1.25rem 3rem; }
       footer.site { max-width:1080px; margin:0 auto; padding:1.6rem 1.25rem 2.5rem; border-top:1px solid var(--line); color:var(--muted); font-size:.82rem; }
       footer.site .brandline { display:flex; align-items:center; gap:.5rem; margin-top:.4rem; }
+      footer.site .copyright { margin:.9rem 0 0; font-size:.76rem; }
       h1 { font-size:1.95rem; line-height:1.2; margin:.1em 0 .35em; letter-spacing:-.01em; }
       h2 { font-size:1.15rem; margin:1.6em 0 .4em; }
       .muted { color:var(--muted); }
@@ -101,6 +102,7 @@ const ogImage = new URL(image || '/og-default.png', site).href;
           <span class="t-ko">· 협찬을 받지 않으며, 유행을 따르지 않습니다.</span>
         </span>
       </p>
+      <p class="copyright">© 2026 <Logo height={12} />™ (sift41.com). <span class="t-en">Unauthorized copying is prohibited.</span><span class="t-ko">무단 복제를 금합니다.</span> All rights reserved.</p>
     </footer>
     <a class="home-fab" href={url('/')} aria-label="Home, Sift41" title="Home"><img src={url('/logo-mark.svg?v=ff6a00')} alt="Home" /></a>
     <script is:inline>
